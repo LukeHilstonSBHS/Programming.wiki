@@ -1,3 +1,13 @@
+Planning:
+Variables
+playerXpos, playerYpos, playersize, playerXspeed, playerYspeed, platformXpos, platformYpos, platformHeight, platformWidth, platformYspeed, player name and ai scores, player, and difficulty.
+
+Arrays
+Platforms(multiple platforms for ball to travel on X axis
+
+
+
+
 How do you win? 
 Getting to the bottom of the screen by going through the gaps in the platforms.
  
